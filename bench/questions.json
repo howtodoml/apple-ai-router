@@ -1,0 +1,159 @@
+[
+  {
+    "id": "q01",
+    "task": "lookup",
+    "question": "How long must a full-time employee work before benefits start?",
+    "expect_all": [
+      [
+        "90 days",
+        "90-day",
+        "ninety days"
+      ]
+    ]
+  },
+  {
+    "id": "q02",
+    "task": "lookup",
+    "question": "What percentage of generic drug costs does the plan reimburse?",
+    "expect_all": [
+      [
+        "90%",
+        "90 percent",
+        "ninety percent"
+      ]
+    ]
+  },
+  {
+    "id": "q03",
+    "task": "lookup",
+    "question": "What is the lifetime orthodontic maximum per child?",
+    "expect_all": [
+      [
+        "$2,500",
+        "$2500",
+        "2,500",
+        "2500"
+      ]
+    ]
+  },
+  {
+    "id": "q04",
+    "task": "lookup",
+    "question": "How many EAP counselling sessions are available per issue each year?",
+    "expect_all": [
+      [
+        "8",
+        "eight"
+      ]
+    ]
+  },
+  {
+    "id": "q05",
+    "task": "multi-fact",
+    "question": "I'm a part-time employee working 25 hours a week. What coverage can I get, and when does it start?",
+    "expect_all": [
+      [
+        "health"
+      ],
+      [
+        "dental"
+      ],
+      [
+        "180 days",
+        "180-day"
+      ]
+    ]
+  },
+  {
+    "id": "q06",
+    "task": "multi-fact",
+    "question": "What is needed to claim massage therapy, and what is the annual maximum for it?",
+    "expect_all": [
+      [
+        "referral"
+      ],
+      [
+        "$500",
+        "500"
+      ]
+    ]
+  },
+  {
+    "id": "q07",
+    "task": "reasoning",
+    "question": "My son is 10 and my birthday is in March. My wife's birthday is in July. Both of us have coverage. Whose plan do we submit his claim to first?",
+    "expect_all": [
+      [
+        "your plan",
+        "your own plan",
+        "yours"
+      ]
+    ]
+  },
+  {
+    "id": "q08",
+    "task": "reasoning",
+    "question": "I had a crown done 8 months after I enrolled. How much does the plan cover?",
+    "expect_all": [
+      [
+        "not covered",
+        "no coverage",
+        "isn't covered",
+        "is not covered",
+        "not eligible",
+        "not yet eligible",
+        "won't be covered",
+        "will not be covered",
+        "not yet covered",
+        "doesn't cover",
+        "does not cover",
+        "0%"
+      ]
+    ]
+  },
+  {
+    "id": "q09",
+    "task": "reasoning",
+    "question": "My daughter is 14. How often can she get an eye exam?",
+    "expect_all": [
+      [
+        "12 months",
+        "every year",
+        "once a year",
+        "annually",
+        "yearly"
+      ]
+    ]
+  },
+  {
+    "id": "q10",
+    "task": "unanswerable",
+    "question": "How much life insurance coverage does the plan provide?",
+    "expect_all": [
+      [
+        "not in the document"
+      ]
+    ]
+  },
+  {
+    "id": "q11",
+    "task": "unanswerable",
+    "question": "Does the plan cover IVF treatment?",
+    "expect_all": [
+      [
+        "not in the document"
+      ]
+    ]
+  },
+  {
+    "id": "q12",
+    "task": "extraction",
+    "question": "Return only a JSON object with these keys and numeric values from the document: claim_deadline_months, electronic_claim_days, paper_claim_days, life_insurance_conversion_days.",
+    "expect_json": {
+      "claim_deadline_months": 12,
+      "electronic_claim_days": 5,
+      "paper_claim_days": 15,
+      "life_insurance_conversion_days": 31
+    }
+  }
+]
