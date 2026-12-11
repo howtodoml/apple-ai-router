@@ -16,7 +16,7 @@ These are early results from one document and twelve questions, so read them as 
 |---|---|---|---|---|
 | On-device | Apple Foundation Model (AFM 3 Core) | 33/36 | 0 | 1.59 s |
 | Private Cloud Compute | Apple Foundation Model (AFM 3 Cloud) | 30/36 | 6 | 0.95 s |
-| Third-party cloud | Azure OpenAI deployment | 33/36 | 0 | 1.30 s |
+| Third-party cloud | GPT-4o on Azure OpenAI | 33/36 | 0 | 1.30 s |
 | Local open-weight | Qwen2.5 3B Instruct, 4-bit, served with MLX | 30/36 | 0 | 1.40 s |
 
 Every miss below happened on all three repeats. The answers were word-for-word the same across repeats, except in the MLX run with no prompt cache. There, four questions changed wording slightly between repeats, but no answer changed from right to wrong or back.
