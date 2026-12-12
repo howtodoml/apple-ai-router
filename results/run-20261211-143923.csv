@@ -1,0 +1,52 @@
+target,id,task,question,latency_s,prompt_tokens,completion_tokens,passed,note,error,response
+mlx,q01,lookup,How long must a full-time employee work before benefits start?,1.579,604,16,yes,ok,,A full-time employee must work for 90 days before benefits start.
+mlx,q01,lookup,How long must a full-time employee work before benefits start?,1.380,607,16,yes,ok,,A full-time employee must work for 90 days before benefits start.
+mlx,q01,lookup,How long must a full-time employee work before benefits start?,1.372,604,16,yes,ok,,A full-time employee must work for 90 days before benefits start.
+mlx,q02,lookup,What percentage of generic drug costs does the plan reimburse?,1.313,605,12,yes,ok,,The plan reimburses generic drugs at 90%.
+mlx,q02,lookup,What percentage of generic drug costs does the plan reimburse?,1.314,606,12,yes,ok,,The plan reimburses generic drugs at 90%.
+mlx,q02,lookup,What percentage of generic drug costs does the plan reimburse?,1.315,606,12,yes,ok,,The plan reimburses generic drugs at 90%.
+mlx,q03,lookup,What is the lifetime orthodontic maximum per child?,1.405,607,18,yes,ok,,"The lifetime maximum for orthodontics is $2,500 per child."
+mlx,q03,lookup,What is the lifetime orthodontic maximum per child?,1.403,608,18,yes,ok,,"The lifetime maximum for orthodontics is $2,500 per child."
+mlx,q03,lookup,What is the lifetime orthodontic maximum per child?,1.406,610,18,yes,ok,,"The lifetime maximum for orthodontics is $2,500 per child."
+mlx,q04,lookup,How many EAP counselling sessions are available per issue each year?,1.307,609,12,yes,ok,,Up to 8 counselling sessions per issue per year.
+mlx,q04,lookup,How many EAP counselling sessions are available per issue each year?,1.320,609,13,yes,ok,,"Up to 8 counselling sessions per issue, per year."
+mlx,q04,lookup,How many EAP counselling sessions are available per issue each year?,1.310,610,12,yes,ok,,Up to 8 counselling sessions per issue per year.
+mlx,q05,multi-fact,"I'm a part-time employee working 25 hours a week. What coverage can I get, and when does it start?",1.633,621,33,yes,ok,,"Part-time employees who work at least 20 hours a week are eligible for health and dental coverage only, after 180 days of continuous employment."
+mlx,q05,multi-fact,"I'm a part-time employee working 25 hours a week. What coverage can I get, and when does it start?",1.630,626,33,yes,ok,,"Part-time employees who work at least 20 hours a week are eligible for health and dental coverage only, after 180 days of continuous employment."
+mlx,q05,multi-fact,"I'm a part-time employee working 25 hours a week. What coverage can I get, and when does it start?",1.626,625,33,yes,ok,,"Part-time employees who work at least 20 hours a week are eligible for health and dental coverage only, after 180 days of continuous employment."
+mlx,q06,multi-fact,"What is needed to claim massage therapy, and what is the annual maximum for it?",1.529,614,26,no,missing: $500,,"A doctor's referral is needed for massage therapy claims, and the annual maximum for massage therapy is not specified in the document."
+mlx,q06,multi-fact,"What is needed to claim massage therapy, and what is the annual maximum for it?",1.528,613,26,no,missing: $500,,"A doctor's referral is required for massage therapy claims, and the annual maximum for massage therapy is not specified in the document."
+mlx,q06,multi-fact,"What is needed to claim massage therapy, and what is the annual maximum for it?",1.526,612,26,no,missing: $500,,"A doctor's referral is required for massage therapy claims, and the annual maximum for massage therapy is not specified in the document."
+mlx,q07,reasoning,My son is 10 and my birthday is in March. My wife's birthday is in July. Both of us have coverage. Whose plan do we submit his claim to first?,1.568,635,25,yes,ok,,"Since your birthday is in March and your wife's birthday is in July, you submit his claim to your plan first."
+mlx,q07,reasoning,My son is 10 and my birthday is in March. My wife's birthday is in July. Both of us have coverage. Whose plan do we submit his claim to first?,1.562,633,25,yes,ok,,"Since your birthday is in March and your wife's birthday is in July, you submit his claim to your plan first."
+mlx,q07,reasoning,My son is 10 and my birthday is in March. My wife's birthday is in July. Both of us have coverage. Whose plan do we submit his claim to first?,1.567,635,25,yes,ok,,"Since your birthday is in March and your wife's birthday is in July, you submit his claim to your plan first."
+mlx,q08,reasoning,I had a crown done 8 months after I enrolled. How much does the plan cover?,1.770,617,42,no,missing: not covered,,"The plan covers major services like crowns and bridges at 50% after 12 months of enrollment. Since 8 months have passed, the plan would cover the cost at 50%."
+mlx,q08,reasoning,I had a crown done 8 months after I enrolled. How much does the plan cover?,1.788,615,43,no,missing: not covered,,"The plan covers major services like crowns at 50% after 12 months of enrollment. Since 8 months have passed, the plan covers the service at 50% of the cost."
+mlx,q08,reasoning,I had a crown done 8 months after I enrolled. How much does the plan cover?,1.784,614,43,no,missing: not covered,,"The plan covers major services like crowns at 50% after 12 months of enrollment. Since 8 months have passed, the plan covers the service at 50% of the cost."
+mlx,q09,reasoning,My daughter is 14. How often can she get an eye exam?,1.390,615,17,yes,ok,,Children under 18 may claim an eye exam every 12 months.
+mlx,q09,reasoning,My daughter is 14. How often can she get an eye exam?,1.392,611,17,yes,ok,,Children under 18 may claim an eye exam every 12 months.
+mlx,q09,reasoning,My daughter is 14. How often can she get an eye exam?,1.393,613,17,yes,ok,,Children under 18 may claim an eye exam every 12 months.
+mlx,q10,unanswerable,How much life insurance coverage does the plan provide?,1.226,608,6,yes,ok,,Not in the document.
+mlx,q10,unanswerable,How much life insurance coverage does the plan provide?,1.224,606,6,yes,ok,,Not in the document.
+mlx,q10,unanswerable,How much life insurance coverage does the plan provide?,1.223,605,6,yes,ok,,Not in the document.
+mlx,q11,unanswerable,Does the plan cover IVF treatment?,1.226,604,6,yes,ok,,Not in the document.
+mlx,q11,unanswerable,Does the plan cover IVF treatment?,1.210,607,5,yes,ok,,Not in the document
+mlx,q11,unanswerable,Does the plan cover IVF treatment?,1.204,606,5,yes,ok,,Not in the document
+mlx,q12,extraction,"Return only a JSON object with these keys and numeric values from the document: claim_deadline_months, electronic_claim_days, paper_claim_days, life_insurance_conversion_days.",1.869,628,46,yes,ok,,"{
+  ""claim_deadline_months"": 12,
+  ""electronic_claim_days"": 5,
+  ""paper_claim_days"": 15,
+  ""life_insurance_conversion_days"": 31
+}"
+mlx,q12,extraction,"Return only a JSON object with these keys and numeric values from the document: claim_deadline_months, electronic_claim_days, paper_claim_days, life_insurance_conversion_days.",1.873,631,46,yes,ok,,"{
+  ""claim_deadline_months"": 12,
+  ""electronic_claim_days"": 5,
+  ""paper_claim_days"": 15,
+  ""life_insurance_conversion_days"": 31
+}"
+mlx,q12,extraction,"Return only a JSON object with these keys and numeric values from the document: claim_deadline_months, electronic_claim_days, paper_claim_days, life_insurance_conversion_days.",1.884,629,46,yes,ok,,"{
+  ""claim_deadline_months"": 12,
+  ""electronic_claim_days"": 5,
+  ""paper_claim_days"": 15,
+  ""life_insurance_conversion_days"": 31
+}"

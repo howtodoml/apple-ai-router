@@ -1,0 +1,58 @@
+target,id,task,question,latency_s,prompt_tokens,completion_tokens,passed,note,error,response
+azure,q01,lookup,How long must a full-time employee work before benefits start?,2.126,541,22,yes,ok,,Full-time employees are eligible for benefits on the first day of the month after 90 days of continuous employment.
+azure,q01,lookup,How long must a full-time employee work before benefits start?,0.988,541,22,yes,ok,,Full-time employees are eligible for benefits on the first day of the month after 90 days of continuous employment.
+azure,q01,lookup,How long must a full-time employee work before benefits start?,2.148,541,22,yes,ok,,Full-time employees are eligible for benefits on the first day of the month after 90 days of continuous employment.
+azure,q02,lookup,What percentage of generic drug costs does the plan reimburse?,0.884,540,12,yes,ok,,The plan reimburses 90% of generic drug costs.
+azure,q02,lookup,What percentage of generic drug costs does the plan reimburse?,2.186,540,12,yes,ok,,The plan reimburses 90% of generic drug costs.
+azure,q02,lookup,What percentage of generic drug costs does the plan reimburse?,1.415,540,12,yes,ok,,The plan reimburses 90% of generic drug costs.
+azure,q03,lookup,What is the lifetime orthodontic maximum per child?,2.249,539,13,yes,ok,,"The lifetime orthodontic maximum per child is $2,500."
+azure,q03,lookup,What is the lifetime orthodontic maximum per child?,1.863,539,13,yes,ok,,"The lifetime orthodontic maximum per child is $2,500."
+azure,q03,lookup,What is the lifetime orthodontic maximum per child?,0.924,539,13,yes,ok,,"The lifetime orthodontic maximum per child is $2,500."
+azure,q04,lookup,How many EAP counselling sessions are available per issue each year?,2.230,542,12,yes,ok,,"Up to 8 counselling sessions per issue, per year."
+azure,q04,lookup,How many EAP counselling sessions are available per issue each year?,2.169,542,12,yes,ok,,"Up to 8 counselling sessions per issue, per year."
+azure,q04,lookup,How many EAP counselling sessions are available per issue each year?,2.104,542,12,yes,ok,,"Up to 8 counselling sessions per issue, per year."
+azure,q05,multi-fact,"I'm a part-time employee working 25 hours a week. What coverage can I get, and when does it start?",1.171,553,33,yes,ok,,"As a part-time employee working 25 hours a week, you are eligible for health and dental coverage only. Your coverage starts after 180 days of continuous employment."
+azure,q05,multi-fact,"I'm a part-time employee working 25 hours a week. What coverage can I get, and when does it start?",1.024,553,33,yes,ok,,"As a part-time employee working 25 hours a week, you are eligible for health and dental coverage only. This coverage starts after 180 days of continuous employment."
+azure,q05,multi-fact,"I'm a part-time employee working 25 hours a week. What coverage can I get, and when does it start?",1.228,553,33,yes,ok,,"As a part-time employee working 25 hours a week, you are eligible for health and dental coverage only. This coverage starts after 180 days of continuous employment."
+azure,q06,multi-fact,"What is needed to claim massage therapy, and what is the annual maximum for it?",1.227,546,22,yes,ok,,A doctor's referral is required to claim massage therapy. The annual maximum for massage therapy is $500 per person.
+azure,q06,multi-fact,"What is needed to claim massage therapy, and what is the annual maximum for it?",1.024,546,26,yes,ok,,"A doctor's referral is required to claim massage therapy. The annual maximum for massage therapy is $500 per practitioner type, per person."
+azure,q06,multi-fact,"What is needed to claim massage therapy, and what is the annual maximum for it?",2.322,546,22,yes,ok,,A doctor's referral is required to claim massage therapy. The annual maximum for massage therapy is $500 per person.
+azure,q07,reasoning,My son is 10 and my birthday is in March. My wife's birthday is in July. Both of us have coverage. Whose plan do we submit his claim to first?,1.261,565,25,yes,ok,,You would submit your son's claim to your plan first because your birthday comes earlier in the calendar year (March vs. July).
+azure,q07,reasoning,My son is 10 and my birthday is in March. My wife's birthday is in July. Both of us have coverage. Whose plan do we submit his claim to first?,2.150,565,25,yes,ok,,You would submit your son's claim to your plan first because your birthday comes earlier in the calendar year (March vs. July).
+azure,q07,reasoning,My son is 10 and my birthday is in March. My wife's birthday is in July. Both of us have coverage. Whose plan do we submit his claim to first?,2.663,565,25,yes,ok,,You would submit your son's claim to your plan first because your birthday comes earlier in the calendar year (March vs. July).
+azure,q08,reasoning,I had a crown done 8 months after I enrolled. How much does the plan cover?,1.603,548,5,no,missing: not covered,,Not in the document.
+azure,q08,reasoning,I had a crown done 8 months after I enrolled. How much does the plan cover?,0.851,548,5,no,missing: not covered,,Not in the document.
+azure,q08,reasoning,I had a crown done 8 months after I enrolled. How much does the plan cover?,1.125,548,5,no,missing: not covered,,Not in the document.
+azure,q09,reasoning,My daughter is 14. How often can she get an eye exam?,1.331,544,16,yes,ok,,Your 14-year-old daughter can get an eye exam every 12 months.
+azure,q09,reasoning,My daughter is 14. How often can she get an eye exam?,0.898,544,16,yes,ok,,Your 14-year-old daughter can get an eye exam every 12 months.
+azure,q09,reasoning,My daughter is 14. How often can she get an eye exam?,1.543,544,16,yes,ok,,Your 14-year-old daughter can get an eye exam every 12 months.
+azure,q10,unanswerable,How much life insurance coverage does the plan provide?,1.330,539,5,yes,ok,,Not in the document.
+azure,q10,unanswerable,How much life insurance coverage does the plan provide?,2.372,539,5,yes,ok,,Not in the document.
+azure,q10,unanswerable,How much life insurance coverage does the plan provide?,2.152,539,5,yes,ok,,Not in the document.
+azure,q11,unanswerable,Does the plan cover IVF treatment?,0.921,536,5,yes,ok,,Not in the document.
+azure,q11,unanswerable,Does the plan cover IVF treatment?,1.127,536,5,yes,ok,,Not in the document.
+azure,q11,unanswerable,Does the plan cover IVF treatment?,1.023,536,5,yes,ok,,Not in the document.
+azure,q12,extraction,"Return only a JSON object with these keys and numeric values from the document: claim_deadline_months, electronic_claim_days, paper_claim_days, life_insurance_conversion_days.",1.227,564,47,yes,ok,,"```json
+{
+  ""claim_deadline_months"": 12,
+  ""electronic_claim_days"": 5,
+  ""paper_claim_days"": 15,
+  ""life_insurance_conversion_days"": 31
+}
+```"
+azure,q12,extraction,"Return only a JSON object with these keys and numeric values from the document: claim_deadline_months, electronic_claim_days, paper_claim_days, life_insurance_conversion_days.",1.098,564,47,yes,ok,,"```json
+{
+  ""claim_deadline_months"": 12,
+  ""electronic_claim_days"": 5,
+  ""paper_claim_days"": 15,
+  ""life_insurance_conversion_days"": 31
+}
+```"
+azure,q12,extraction,"Return only a JSON object with these keys and numeric values from the document: claim_deadline_months, electronic_claim_days, paper_claim_days, life_insurance_conversion_days.",0.933,564,47,yes,ok,,"```json
+{
+  ""claim_deadline_months"": 12,
+  ""electronic_claim_days"": 5,
+  ""paper_claim_days"": 15,
+  ""life_insurance_conversion_days"": 31
+}
+```"
