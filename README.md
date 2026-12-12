@@ -4,6 +4,8 @@ Where should an AI request run: on the device, on Apple's Private Cloud Compute,
 
 This project measures that choice on real hardware. It sends the same questions to each option and records accuracy, latency and token use. Then it turns the results into a router that picks a target per request and logs why.
 
+The results are written up in [Local First, Cloud Second, Measured](https://medium.com/@howtodoml/local-first-cloud-second-measured-b9547964e656) on Medium. The full findings are in [docs/FINDINGS.md](docs/FINDINGS.md).
+
 ## Targets
 
 | Name | What it is | How it is reached |

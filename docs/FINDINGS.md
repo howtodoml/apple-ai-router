@@ -2,6 +2,8 @@
 
 These are early results from one document and twelve questions, so read them as a first look rather than a verdict. Every response was read by hand, not just scored.
 
+I wrote these results up for a general reader in [Local First, Cloud Second, Measured](https://medium.com/@howtodoml/local-first-cloud-second-measured-b9547964e656) on Medium.
+
 ## Setup
 
 - Machine: 14-inch MacBook Pro (2021), Apple M1 Pro, 16 GB, macOS 27.2.1
