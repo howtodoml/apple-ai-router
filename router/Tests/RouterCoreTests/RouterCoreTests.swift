@@ -76,6 +76,15 @@ import Testing
         #expect(!d.flagWithoutCheck)
     }
 
+    @Test func testRouteLineNamesFallbacksAndSecondOpinion() {
+        let d = Decision(primary: .pcc, fallbacks: [.onDevice, .azure], secondOpinion: .azure,
+                         flagWithoutCheck: false, reasons: [])
+        #expect(d.routeLine == "pcc, then on-device, azure; second opinion from azure")
+        let alone = Decision(primary: .onDevice, fallbacks: [], secondOpinion: nil,
+                             flagWithoutCheck: false, reasons: [])
+        #expect(alone.routeLine == "on-device")
+    }
+
     @Test func testConditionalWithoutAzureIsFlagged() {
         let q = "I had a crown done 8 months after I enrolled. How much does the plan cover?"
         let d = Policy.decide(Policy.features(question: q, document: short), allUp(azure: false))

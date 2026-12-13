@@ -8,6 +8,8 @@ let package = Package(
         .executable(name: "airouter", targets: ["airouter"]),
         .executable(name: "airouter-mcp", targets: ["airouter-mcp"]),
         .library(name: "RouterCore", targets: ["RouterCore"]),
+        // For the AIRouterApp Xcode project, which wraps the router in App Intents.
+        .library(name: "Backends", targets: ["Backends"]),
     ],
     targets: [
         // Pure routing logic. No Apple-only frameworks, so it can be tested anywhere.

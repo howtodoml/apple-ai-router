@@ -123,11 +123,7 @@ struct MCPServer {
         }
     }
 
-    static func routeLine(_ d: Decision) -> String {
-        d.primary.rawValue +
-            (d.fallbacks.isEmpty ? "" : ", then " + d.fallbacks.map(\.rawValue).joined(separator: ", ")) +
-            (d.secondOpinion.map { "; second opinion from \($0.rawValue)" } ?? "")
-    }
+    static func routeLine(_ d: Decision) -> String { d.routeLine }
 
     static func toolError(_ message: String) -> [String: Any] {
         ["content": [["type": "text", "text": message]], "isError": true]

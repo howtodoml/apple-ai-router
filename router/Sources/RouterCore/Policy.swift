@@ -135,3 +135,12 @@ public enum Policy {
                         flagWithoutCheck: flagWithoutCheck, reasons: reasons)
     }
 }
+
+public extension Decision {
+    /// One line for people: "pcc, then on-device, azure; second opinion from azure".
+    var routeLine: String {
+        primary.rawValue +
+            (fallbacks.isEmpty ? "" : ", then " + fallbacks.map(\.rawValue).joined(separator: ", ")) +
+            (secondOpinion.map { "; second opinion from \($0.rawValue)" } ?? "")
+    }
+}
