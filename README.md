@@ -39,3 +39,7 @@ Run the benchmark in a second Terminal window:
 Optional targets are configured in `.env.local` (copy `.env.example`). Add them with `--targets system,pcc,azure,mlx`.
 
 Each run writes `results/run-<timestamp>.csv` with every response, and `results/run-<timestamp>.md` with a summary table. Scoring is a keyword or JSON check, so read the responses before quoting a result.
+
+## Router
+
+`router/` turns the findings into a Swift router that picks a target per question and logs why. It runs as a command-line tool, as an MCP server, and through App Intents in Shortcuts, Siri and Spotlight via the `AIRouterApp` Xcode project. See [router/README.md](router/README.md).

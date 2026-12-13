@@ -57,7 +57,24 @@ The server finds the project folder from its own location, or from `AIROUTER_PRO
 
 Keep `fm serve --socket /tmp/fm.sock` running in the Terminal app so PCC stays reachable.
 
+## App Intents
+
+`../AIRouterApp` is a small macOS app that puts the router in Shortcuts, Siri and Spotlight. It links the `Backends` and `RouterCore` libraries from this package. It has two intents:
+
+- Ask a Benefits Question routes and answers a question. Siri reads a short answer and says where it ran. The full text, with the route and reasons, is the action's output in Shortcuts.
+- Explain a Route shows the route and reasons without calling any model.
+
+Both take a question and an Offline switch. The app also has a window with the same two buttons.
+
+The app looks for the project in `AIROUTER_PROJECT`, then in the folder set in its window, then in `~/apple-ai-router`. Every Ask is logged to `results/route-app-<date>.jsonl`.
+
+To build it, open `AIRouterApp/AIRouterApp.xcodeproj` in Xcode 27 and run it once. Two settings matter:
+
+- App Sandbox is off, so the app can reach `/tmp/fm.sock` and read `.env.local`.
+- It's signed with an Apple Development certificate. With "Sign to Run Locally", Shortcuts lists the actions but can't run them, and fails with `LinkDaemon.ProcessRegistry.Errors error 0`. On a new Mac, if `security find-identity -v -p codesigning` finds no valid identity after you add the certificate in Xcode, install Apple's WWDR G3 intermediate certificate.
+
+`DEVELOPMENT_TEAM` in the project file is the author's team. Change it to your own.
+
 ## Next steps
 
-- App Intents, so the router shows up in Shortcuts, Siri and Spotlight. This needs an app bundle built with Xcode, so it's left for a separate step.
 - New test questions, to check the health and conditional word lists on questions they weren't written against.
